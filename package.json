@@ -1,0 +1,24 @@
+{
+  "name": "cloud-based-smart-waste-collection-monitoring-system",
+  "version": "1.0.0",
+  "description": "Cloud-Based Smart Waste Collection Monitoring System with IoT Telemetry & Fleet Tracking",
+  "scripts": {
+    "backend": "cd backend && npm start",
+    "backend:dev": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "frontend:build": "cd frontend && npm run build",
+    "db:seed": "powershell -Command \"Get-Content database/schema.sql -Raw | mysql -u root; Get-Content database/seed.sql -Raw | mysql -u root\""
+  },
+  "keywords": [
+    "smart-waste",
+    "iot-telemetry",
+    "fleet-monitoring",
+    "express",
+    "react",
+    "mysql",
+    "leaflet",
+    "recharts"
+  ],
+  "author": "Smart Waste Solutions",
+  "license": "MIT"
+}
